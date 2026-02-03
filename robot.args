@@ -1,0 +1,17 @@
+# Robot Framework Configuration File (.robocop config)
+
+[tool:pytest]
+testpaths = .
+python_files = test_*.py
+python_classes = Test*
+python_functions = test_*
+
+# Robot Framework Configuration
+# ใช้ไฟล์นี้กับคำสั่ง: robot --argumentfile robot.args test_*.robot
+
+--prerunmodifier
+--listener
+--outputdir ./results
+--loglevel INFO
+--consolewidth 120
+--console verbose
